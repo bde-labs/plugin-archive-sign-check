@@ -1,0 +1,16 @@
+{
+  "description": "Invented fixture. The release has no signing metadata (null), so no check is required.",
+  "archive_base64": "SW52ZW50ZWQgdW5zaWduZWQgcGx1Z2luIGFyY2hpdmUgYnl0ZXMuCg==",
+  "signing": null,
+  "signing_keys_response": {
+    "keys": [
+      {
+        "key_id": "codex-test-rsa-2048-v1",
+        "purpose": "PLUGIN_RELEASE_ARCHIVE_SIGNING",
+        "algorithm": "RSA_PKCS1_SHA256",
+        "public_key_spki_der_base64": "MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEAzg1qvekIGyZ4p23hH9TmW/SkfkkKNxZZuhcbIbDz/TUa0NmrGGSZgVqEnzGAlX/x1gFTNwbM+jEgzyRrE/XSu7WdCuLKqAXz8PGKoIszJoaCjXj4EHLWG2w5YNdG+L+wo9/1Rw+gmg3rcQZR7V0SQw1i710CF9B5e8LpLEISSzZ9sMk3iUEj7XJbmWJyBrL4ZCePT9sYXKUU4OLKOWl2DPKyB1qzbrvN7cIG+hd+MFaqyeChPfLHWat9G7SoVYHkPQJPoay7IfWRe6OqJg8bBoobNefl0Exy4upT+0MQvRiinqV6dvjB1+YfUp31ThoDN2xqxWSIsYAUw10RCQ7G0QIDAQAB"
+      }
+    ],
+    "cache_ttl_seconds": 600
+  }
+}

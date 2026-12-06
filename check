@@ -1,0 +1,27 @@
+#!/usr/bin/env bash
+# Offline check: unit tests, then the CLI on the committed samples. Writes no file, needs no network.
+set -euo pipefail
+cd "$(dirname "$0")"
+export PYTHONDONTWRITEBYTECODE=1
+python3 -B -m unittest -q tests.test_plugin_archive_sign_check
+expect() {
+  want=$1
+  shift
+  set +e
+  python3 -B -m plugin_archive_sign_check "$@" >/dev/null 2>&1
+  got=$?
+  set -e
+  if [ "$got" -ne "$want" ]; then
+    echo "check: '$*' should exit $want, got $got" >&2
+    exit 1
+  fi
+}
+expect 0 samples/plugin_archive_signing_v1.json
+expect 0 --json samples/plugin_archive_signing_v1.json
+expect 0 samples/eval-key-ok.json
+expect 0 samples/not-signed.json
+expect 1 samples/tampered-signature.json
+expect 1 --json samples/tampered-signature.json
+expect 2 samples/missing.json
+expect 2
+echo "check: OK"

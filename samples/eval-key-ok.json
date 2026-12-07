@@ -1,0 +1,22 @@
+{
+  "description": "Invented fixture. A 3072-bit RSA key made for this sample signs the SHA-256 digest of the archive bytes; the private key was discarded.",
+  "archive_base64": "SW52ZW50ZWQgcGx1Z2luIGFyY2hpdmUgYnl0ZXMgZm9yIGFuIGV2YWwta2V5IHNhbXBsZS4gTm90IGEgcmVhbCBhcmNoaXZlLgo=",
+  "signing": {
+    "sha256": "3586f3300fd6519b3ebec3208b0907cf52e39c29765800cb090d605b34d0fea9",
+    "signature": "Ill+9vV4unpS/qKiQJ6ggvS1fZZxHpRJzwOqRabZkmHDTmfTJ3ins3laJ2YxqXXWDchYkzYID3SjrfZHsi/7shRNHOgsQw9+0dGhWnPD2hrHjVNVjZVE1hC2r2Pj1j4L4OWdeNg9e+Bq++FbKF7b1rfkF/eIb/PC5+ZCqdsDfXyN5+azNu7rqtvXixl6erU2on1fftBQv6IJQ0tAF/XpioEyM50Tn6knLxioY6Jy83iQ8aunpTgluI5Q/oK2GupQAInZN17B1TWD6zfrkTW7Sqp9PY1/Zg6J8rI4KVRCoNF3rJGCRiEpmpbmw+QDrDX+eV2KHYAAinsNxzplMR/crE5XYlHdCgdmxJkzKlbM1pyUY4JEX+EG1kud9GemJjragAx0uPhhQF4WMflceLxP1tnVfvxPSgzhzeO145CbjeAHBHNQLVxomKecDh4i14jtyaZXYH2/6AuGUhpx+PONDj5BxVWo4e5HXtyWuYQdp702SSNgnYdtGda2fMDUM3Lo",
+    "key_id": "invented-eval-rsa-3072",
+    "algorithm": "RSA_PKCS1_SHA256"
+  },
+  "signing_keys_response": {
+    "keys": [],
+    "eval_keys": [
+      {
+        "key_id": "invented-eval-rsa-3072",
+        "purpose": "EVAL_PLUGIN_RELEASE_ARCHIVE_SIGNING",
+        "algorithm": "RSA_PKCS1_SHA256",
+        "public_key_spki_der_base64": "MIIBojANBgkqhkiG9w0BAQEFAAOCAY8AMIIBigKCAYEAlneaWts10zdjH/vcJdrdnaZE6RsIxXR1GnoyOExrmJDxbIhLAYhh9DZyibKKhQ6XWqa+5ioGlXhXsUUvNQKaWoB6D5U2IPcKEMW07g5yWMg7QWdiDH834CaQlAXeqVcA5MUkDt93fqlQbhy9KaeZUisO8ZrZCFo4HcsKGTC+Fj9b4bsdmIIzk79NvStSHjxNA86QX9Fc6DyEqt1OYbkorvhyWWUlPv9rXO4EUKEWl/pV7DCCUuLoFdwOaWR8XwjgUsVlK1FDuZcYtU2Gto7CDNd+YCUWTHMI/uOkOwrdv8jhpEYdgPZBqR/id4Qxjo3rpy2hFrz/yWz0buSH873j7Xv4RC7MznfFzjpuaX9YvmIvhfsUHd/8H6F7HaHvx0pIEkcr2goQZas1B1dUD9nRw8TzWY6yMJoBHGHg6JIZbeoqPmQKMyPFbHzELKtMSFGFK+oe5I1+0zfiiN/juPqhJggaHJPB2rkJCzDxtcPeuDEH6fK4iwWZeYs5k8muwhx5AgMBAAE="
+      }
+    ],
+    "cache_ttl_seconds": 600
+  }
+}
